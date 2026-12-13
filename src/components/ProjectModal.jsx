@@ -80,9 +80,11 @@ export const ProjectModal = ({ projectId, onClose }) => {
         </p>
 
         <div className="mt-4 flex flex-wrap items-center gap-x-2 sm:gap-x-3 gap-y-1 text-xs sm:text-base text-slate-500 dark:text-slate-400 font-semibold break-keep">
-          <span className="font-bold text-slate-700 dark:text-slate-200">{project.author}</span>
-          <span>·</span>
-          <span>{project.affiliation}</span>
+          {project.author && (
+            <span className="font-bold text-slate-700 dark:text-slate-200">{project.author}</span>
+          )}
+          {project.author && project.affiliation && <span>·</span>}
+          {project.affiliation && <span>{project.affiliation}</span>}
           {project.email && (
             <>
               <span>·</span>
@@ -90,6 +92,27 @@ export const ProjectModal = ({ projectId, onClose }) => {
             </>
           )}
         </div>
+
+        {(project.course || project.team || project.award) && (
+          <div className="mt-4 flex flex-wrap gap-2 sm:gap-3">
+            {project.award && (
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30 text-xs sm:text-sm font-extrabold break-keep">
+                <Award size={15} className="shrink-0" />
+                <span>{project.award}</span>
+              </span>
+            )}
+            {project.course && (
+              <span className="inline-flex items-center px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700/80 text-xs sm:text-sm font-bold break-keep">
+                수업/과정: {project.course}
+              </span>
+            )}
+            {project.team && (
+              <span className="inline-flex items-center px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700/80 text-xs sm:text-sm font-bold break-keep">
+                팀원: {project.team}
+              </span>
+            )}
+          </div>
+        )}
       </div>
 
       {/* PC: 2-Column Split View: Left = SPAR+I (50%) / Right = Demo & Visual Artifacts (50%) */}

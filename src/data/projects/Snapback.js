@@ -1,5 +1,9 @@
 import snapbackIcon from '../../assets/snapback_icon.png';
 import snapbackDesignB3 from '../../assets/snapback_design_B3.png';
+import snapbackLiveDesktop from '../../assets/snapback_live_desktop.png';
+import snapbackProtoHomeUi from '../../assets/snapback_proto_home_ui.png';
+import snapbackProtoChat from '../../assets/snapback_proto_chat.png';
+import snapbackProtoResult from '../../assets/snapback_proto_result.png';
 
 export const snapback = {
   id: 'snapback',
@@ -7,6 +11,11 @@ export const snapback = {
   subtitle: '2026-2학기 AI융합캡스톤디자인 전공과제 · 창의융합경진대회 금상 수상작 | 기억 기반 대화형 AI 스마트 갤러리 (iOS & 웹)',
   tags: ['창의융합경진대회 금상', 'AI융합캡스톤디자인', 'Flutter 3.50', 'OpenAI gpt-4o-mini', 'Embeddings', 'AI-UX'],
   period: '2026.09 - 2026.12',
+  author: '이주형 (Joohyoung Yi)',
+  affiliation: '서강대학교 (Sogang University)',
+  course: '2026-2학기 AI융합캡스톤디자인 (전공과제)',
+  team: '이주형, 추예진, 배나현, AKBI (4인 팀)',
+  award: '2026-2학기 창의융합경진대회 금상 수상',
   page: 'https://snapback-virid.vercel.app',
   link: 'https://github.com/meisteryi/Snapback',
   featuredImage: snapbackIcon,
@@ -34,12 +43,27 @@ export const snapback = {
     ],
     results: [
       {
-        title: '2026-2학기 창의융합경진대회 금상 수상 🏆 & B3 디자인 시스템',
-        desc: '2026-2학기 AI융합캡스톤디자인 전공과제(이주형·추예진·배나현·AKBI)로 출품하여 창의융합경진대회 금상을 수상했습니다. 카메라 캐릭터 \'찰칵이\'와 화이트 오렌지(#F26B1D) B3 디자인 시스템, 사진·기억·기록·앨범·월간 리캡, iOS Live Activity를 일관된 비주얼로 완성했습니다.',
-        figs: [snapbackIcon, snapbackDesignB3],
+        title: '라이브 웹 서비스(Vercel) 온보딩 & 브랜드 디자인 시스템(B3)',
+        desc: '2026-2학기 AI융합캡스톤디자인 전공과제(이주형·추예진·배나현·AKBI)로 출품하여 창의융합경진대회 금상을 수상했습니다. 실제 배포된 Flutter 웹 앱(snapback-virid.vercel.app)의 시작 화면과 카메라 캐릭터 \'찰칵이\', 화이트 오렌지(#F26B1D) B3 디자인 시스템을 완성했습니다.',
+        figs: [snapbackLiveDesktop, snapbackDesignB3],
         captions: [
-          '그림 1: Snapback 공식 앱 아이콘 및 마스코트 캐릭터 \'찰칵이\'',
+          '그림 1: Vercel 라이브 배포 웹 앱(snapback-virid.vercel.app) 온보딩 실행 화면',
           '그림 2: Snapback 디자인 B3 (화이트 오렌지) UI/UX 시스템 시안'
+        ]
+      },
+      {
+        title: '모바일 홈 갤러리 & 실시간 AI 사진 분석 진행 카드 UI',
+        desc: '월별 3열 사진 그리드, 자연어 검색바와 추천 칩("비 오는 날 카페", "노을 진 강가"), 그리고 다른 기능을 탐색하면서도 진행률을 확인할 수 있는 플로팅 AI 분석 카드(42 / 300장 · 14%)를 구현했습니다.',
+        figs: [snapbackProtoHomeUi],
+        captions: ['그림 3: Snapback 모바일 홈 화면, 월별 갤러리 및 플로팅 AI 분석 진행 카드']
+      },
+      {
+        title: '대화형 기억 검색 ("질문 한 번 더하기") & 단서 매칭 결과 화면',
+        desc: '사용자가 입력한 기억 문장에서 상위 후보를 가장 잘 가르는 질문 1개를 AI가 생성해 후보를 좁히고, 최종 검색 결과에서 일치 확률(92%)과 매칭된 단서(✓ 비 오는 날 ✓ 창가 ✓ 디저트)를 직관적으로 제시합니다.',
+        figs: [snapbackProtoChat, snapbackProtoResult],
+        captions: [
+          '그림 4: 후보 128장을 좁히는 AI 대화형 추가 질문 인터페이스',
+          '그림 5: 일치 확률 및 매칭 단서(✓)가 시각화된 기억 검색 결과 화면'
         ]
       }
     ],
