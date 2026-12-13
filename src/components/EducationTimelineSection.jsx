@@ -115,6 +115,34 @@ export const EducationTimelineSection = () => {
               </div>
 
               <div className="space-y-6">
+                {/* 2026-2 Creative Convergence Competition Gold Prize */}
+                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2 sm:gap-4 pb-6 border-b border-slate-200/60 dark:border-slate-800/60">
+                  <div className="flex items-start gap-3">
+                    <div className="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+                      <Award className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h4 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white break-keep">
+                          2026-2학기 창의융합경진대회 금상 수상
+                        </h4>
+                        <span className="px-2 py-0.5 rounded-md bg-amber-500/15 text-amber-700 dark:text-amber-400 text-[10px] font-bold">
+                          금상 🏆
+                        </span>
+                      </div>
+                      <p className="text-xs sm:text-sm font-semibold text-slate-500 dark:text-slate-400 mt-0.5 break-keep">
+                        AI융합캡스톤디자인 전공과제 · Snapback (팀원: 이주형·추예진·배나현·AKBI)
+                      </p>
+                      <p className="text-xs text-slate-600 dark:text-slate-300 mt-2 leading-relaxed break-keep">
+                        기억 기반 대화형 AI 스마트 갤러리 'Snapback'을 기획·개발(OpenAI gpt-4o-mini &amp; Embeddings 하이브리드 검색, 2단계 기억 학습, 월간 리캡, iOS Live Activity)하여 경진대회 금상을 수상했습니다.
+                      </p>
+                    </div>
+                  </div>
+                  <span className="self-start sm:self-auto ml-12 sm:ml-0 px-2.5 py-1 rounded-lg bg-amber-500/10 text-amber-700 dark:text-amber-400 text-xs font-mono font-bold shrink-0">
+                    2026.09 ~ 2026.12
+                  </span>
+                </div>
+
                 {/* Student Council President */}
                 <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2 sm:gap-4 pb-6 border-b border-slate-200/60 dark:border-slate-800/60">
                   <div className="flex items-start gap-3">

@@ -80,8 +80,8 @@ export const ProjectGridSection = ({ selectedKeyword, onSelectKeyword, onOpenPro
     {
       id: 'snapback',
       title: '스냅백 (Snapback): 기억 기반 대화형 AI 스마트 갤러리',
-      badge: 'iOS & Web AI Gallery',
-      description: '흐릿하게 기억나는 장면을 문장으로 말하면 OpenAI gpt-4o-mini 기반 4대 관점 분석·512px/1280px 2단계 파이프라인·대화형 질의응답·2단계 기억 학습으로 사진을 찾아주고 기록과 AI 앨범으로 이어주는 스마트 갤러리.',
+      badge: '창의융합경진대회 금상 🏆 · 캡스톤',
+      description: '2026-2학기 AI융합캡스톤디자인 전공과제(팀: 이주형·추예진·배나현·AKBI) · 창의융합경진대회 금상 수상작. OpenAI gpt-4o-mini & Embeddings 기반 4대 관점 분석, 대화형 질의응답, 2단계 기억 학습, 3단계 AI 앨범 및 월간 리캡을 제공하는 iOS & 웹 스마트 갤러리.',
       competencyTags: ['#AI파이프라인', '#AI-UX', '#도메인분석'],
       github: 'https://github.com/meisteryi/Snapback'
     },
