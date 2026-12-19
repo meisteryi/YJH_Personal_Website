@@ -69,9 +69,9 @@ function App() {
   };
 
   const getKeywordForProject = (projId) => {
-    if (['scout', 'unseenmap'].includes(projId)) return '#도메인분석';
-    if (['shen', 'mus', 'tabilens', 'kkumteul', 'warmth', 'rendi', 'snapback', 'samethumbdetect'].includes(projId)) return '#AI파이프라인';
-    return '#AI-UX';
+    if (['shen', 'kkumteul', 'samethumbdetect', 'scout', 'mus'].includes(projId)) return '#AI모델링';
+    if (['tabilens', 'warmth', 'rendi', 'snapback', 'liargame'].includes(projId)) return '#AI프로덕트';
+    return '#UX인터랙션';
   };
 
   const parseHashAndSetState = () => {
